@@ -15,7 +15,7 @@ def calculate_grade():
                         print("marks should range in between 0 and 100")
                         continue
                     marks.append(mark)
-                    total +=marks[i]
+                    total +=mark
                     break
             avg = total/n
             print("grade = ",avg)

@@ -14,7 +14,7 @@ def sum_product():
                 product = 1
                 x = n
                 while True :
-                 if n == 0 :
+                 if n == 0:
                     break    
                  temp = n % 10
                  sum += temp
