@@ -10,5 +10,5 @@ def accept():
                 a.append(i)
             print(a)
             break
-        except ValueError:
+        except :
             print("invalid input enter positive integers ")
